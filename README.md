@@ -44,7 +44,7 @@ echo $string->toUpper();  // HELLO WORLD
 
 ## Philosophy
 
-Please read [PHILOSOPHY.md](PHILOSOPHY.md) to learn more about our philosophy.
+Please read [OTAKU Manifesto](https://otakumanifesto.org/manifesto/) to learn more about our philosophy.
 
 ## License
 
@@ -61,7 +61,3 @@ Check [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) to learn more about our code of c
 ## Security
 
 Check [SECURITY.md](SECURITY.md) to learn more about our security policy.
-
-## Changelog
-
-Check [CHANGELOG.md](CHANGELOG.md) for more information.
